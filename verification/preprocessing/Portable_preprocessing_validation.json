@@ -1,0 +1,9 @@
+{
+  "60_audio_samples_tested": true,
+  "100_cache_comparisons": true,
+  "All_features_finite": true,
+  "All_feature_shapes_match": true,
+  "All_features_within_tolerance": true,
+  "60_epsilon_comparisons": true,
+  "Portable_module_syntax_valid": true
+}

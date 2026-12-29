@@ -1,0 +1,16 @@
+Test subarchive size (GB): 2.08
+Processed 200/2329 | Converted 200 | Existing 0 | Errors 0
+Processed 400/2329 | Converted 400 | Existing 0 | Errors 0
+Processed 600/2329 | Converted 600 | Existing 0 | Errors 0
+Processed 800/2329 | Converted 800 | Existing 0 | Errors 0
+Processed 1000/2329 | Converted 1000 | Existing 0 | Errors 0
+Processed 1200/2329 | Converted 1200 | Existing 0 | Errors 0
+Processed 1400/2329 | Converted 1400 | Existing 0 | Errors 0
+Processed 1600/2329 | Converted 1600 | Existing 0 | Errors 0
+Processed 1800/2329 | Converted 1800 | Existing 0 | Errors 0
+Processed 2000/2329 | Converted 2000 | Existing 0 | Errors 0
+Processed 2200/2329 | Converted 2200 | Existing 0 | Errors 0
+Eligible clips: 2329
+Accessible WAV files: 2329
+Missing WAV files: 0
+Conversion errors: 0

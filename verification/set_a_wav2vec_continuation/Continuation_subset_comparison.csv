@@ -1,0 +1,15 @@
+Training_Size,Comparison_Group,Common_Samples,Exact_Membership,Exact_Order,CREMA_Speakers,RAVDESS_Speakers,Used_In_Continuation
+400,historical_wav2vec2,26,False,False,58,15,False
+400,reconstructed_unverified,41,False,False,58,15,False
+800,historical_wav2vec2,110,False,False,58,15,False
+800,reconstructed_unverified,158,False,False,58,15,False
+1200,historical_wav2vec2,251,False,False,58,15,False
+1200,reconstructed_unverified,344,False,False,58,15,False
+2000,historical_wav2vec2,709,False,False,58,15,False
+2000,reconstructed_unverified,914,False,False,58,15,False
+3000,historical_wav2vec2,1588,False,False,58,15,True
+3000,reconstructed_unverified,2085,False,False,58,15,True
+4000,historical_wav2vec2,2837,False,False,58,15,True
+4000,reconstructed_unverified,3730,False,False,58,15,True
+5402,historical_wav2vec2,5138,False,False,58,15,True
+5402,reconstructed_unverified,5138,False,False,58,15,True

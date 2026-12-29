@@ -1,0 +1,103 @@
+{
+  "evidence_type": "Recovered historical notebook source and saved execution output",
+  "source_cell": 74,
+  "original_source_sha256": "cfa0a6dceea133288504d382dea50b8bce86d9e114e5040a4d967f4bf746b0a8",
+  "original_output_sha256": "a87b712dbd2eb8fcdd708dfefc65f0b5faa26ea33b372f80c9db3eb959b11762",
+  "output_format": "WAV PCM signed 16-bit",
+  "ffmpeg_conversion_options": [
+    "-vn",
+    "-ac",
+    "1",
+    "-ar",
+    "16000",
+    "-t",
+    "4",
+    "-c:a",
+    "pcm_s16le"
+  ],
+  "eligible_clips": 2329,
+  "accessible_wav_files": 2329,
+  "missing_wav_files": 0,
+  "reported_conversion_errors": 0,
+  "historical_progress": [
+    {
+      "processed": 200,
+      "converted": 200,
+      "existing": 0,
+      "errors": 0
+    },
+    {
+      "processed": 400,
+      "converted": 400,
+      "existing": 0,
+      "errors": 0
+    },
+    {
+      "processed": 600,
+      "converted": 600,
+      "existing": 0,
+      "errors": 0
+    },
+    {
+      "processed": 800,
+      "converted": 800,
+      "existing": 0,
+      "errors": 0
+    },
+    {
+      "processed": 1000,
+      "converted": 1000,
+      "existing": 0,
+      "errors": 0
+    },
+    {
+      "processed": 1200,
+      "converted": 1200,
+      "existing": 0,
+      "errors": 0
+    },
+    {
+      "processed": 1400,
+      "converted": 1400,
+      "existing": 0,
+      "errors": 0
+    },
+    {
+      "processed": 1600,
+      "converted": 1600,
+      "existing": 0,
+      "errors": 0
+    },
+    {
+      "processed": 1800,
+      "converted": 1800,
+      "existing": 0,
+      "errors": 0
+    },
+    {
+      "processed": 2000,
+      "converted": 2000,
+      "existing": 0,
+      "errors": 0
+    },
+    {
+      "processed": 2200,
+      "converted": 2200,
+      "existing": 0,
+      "errors": 0
+    }
+  ],
+  "current_wav_header_audit": {
+    "files": 2329,
+    "sample_rate_hz": 16000,
+    "channels": 1
+  },
+  "original_video_available_now": false,
+  "direct_video_waveform_comparison_performed": false,
+  "original_video_sampling_rate_independently_reverified": false,
+  "historical_source_reexecuted": false,
+  "wav2vec_meld_inference_source_cell": 90,
+  "wav2vec_meld_source_sha256": "ffadc884f60915072398515ee840399d20f87eda7990738ddb0697804ba77556",
+  "new_training_performed": false,
+  "new_meld_inference_performed": false
+}

@@ -1,0 +1,17 @@
+Model,Input_Layout,Output_Shape,Finite,Pass,Error
+CNN,B_1_64_251,,False,False,"Expected 3D (unbatched) or 4D (batched) input to conv2d, but got input of size: [2, 1, 1, 64, 251]"
+CNN,B_64_251,"torch.Size([2, 6])",True,True,
+CNN,B_251_64,"torch.Size([2, 6])",True,True,
+CNN,B_1_251_64,,False,False,"Expected 3D (unbatched) or 4D (batched) input to conv2d, but got input of size: [2, 1, 1, 251, 64]"
+LSTM,B_1_64_251,,False,False,"LSTM: Expected input to be 2D or 3D, got 4D instead"
+LSTM,B_64_251,"torch.Size([2, 6])",True,True,
+LSTM,B_251_64,,False,False,"input.size(-1) must be equal to input_size. Expected 64, got 251"
+LSTM,B_1_251_64,,False,False,"LSTM: Expected input to be 2D or 3D, got 4D instead"
+CNN-LSTM,B_1_64_251,,False,False,"Expected 3D (unbatched) or 4D (batched) input to conv2d, but got input of size: [2, 1, 1, 64, 251]"
+CNN-LSTM,B_64_251,"torch.Size([2, 6])",True,True,
+CNN-LSTM,B_251_64,,False,False,"input.size(-1) must be equal to input_size. Expected 1024, got 3968"
+CNN-LSTM,B_1_251_64,,False,False,"Expected 3D (unbatched) or 4D (batched) input to conv2d, but got input of size: [2, 1, 1, 251, 64]"
+Transformer,B_1_64_251,,False,False,mat1 and mat2 shapes cannot be multiplied (128x251 and 64x128)
+Transformer,B_64_251,"torch.Size([2, 6])",True,True,
+Transformer,B_251_64,,False,False,mat1 and mat2 shapes cannot be multiplied (128x251 and 64x128)
+Transformer,B_1_251_64,,False,False,query should be unbatched 2D or batched 3D tensor but received 4-D query tensor

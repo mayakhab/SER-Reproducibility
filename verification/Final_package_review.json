@@ -1,0 +1,76 @@
+{
+  "input_archive_sha256": "0d6d187649572f40ff95a10efb1181e30f02cc276e85fd06f08189a25e70fa29",
+  "input_files": 198,
+  "audio_integrity_rows": 2329,
+  "audio_unique_clips": 2329,
+  "all_audio_records_16khz_mono_finite_nonzero": true,
+  "audio_records_over_64000_samples": 20,
+  "max_audio_samples": 64011,
+  "current_checkpoint_fingerprints": 15,
+  "historical_checkpoint_hashes_available": false,
+  "meld_spot_predictions_matching": 270,
+  "crema_neutral_control_pipeline_matches": 150,
+  "crema_neutral_correct": 111,
+  "historical_wav2vec_speaker_counts": [
+    {
+      "training_size": 400,
+      "crema_speakers": 58,
+      "ravdess_speakers": 14
+    },
+    {
+      "training_size": 800,
+      "crema_speakers": 58,
+      "ravdess_speakers": 15
+    },
+    {
+      "training_size": 1200,
+      "crema_speakers": 58,
+      "ravdess_speakers": 15
+    },
+    {
+      "training_size": 2000,
+      "crema_speakers": 58,
+      "ravdess_speakers": 15
+    },
+    {
+      "training_size": 3000,
+      "crema_speakers": 58,
+      "ravdess_speakers": 15
+    },
+    {
+      "training_size": 4000,
+      "crema_speakers": 58,
+      "ravdess_speakers": 15
+    },
+    {
+      "training_size": 5402,
+      "crema_speakers": 58,
+      "ravdess_speakers": 15
+    }
+  ],
+  "speaker_overlap_across_splits": false,
+  "set_a_candidate_rows": 105,
+  "set_a_missing_individual_accuracy": 63,
+  "set_b_complete_rows": 15,
+  "count_matrix_metric_comparisons_passed": 90,
+  "original_video_comparison_performed": false,
+  "training_reexecuted": false,
+  "inference_reexecuted": false,
+  "source_archive_runtime_reverified": false,
+  "cuda_reverified": false,
+  "publication_approved": false,
+  "anonymous_mirror_published": false,
+  "document_changes": [
+    "README.md",
+    "LIMITATIONS.md"
+  ],
+  "added_files": [
+    ".gitignore",
+    "verification/Final_package_review.json"
+  ],
+  "original_scientific_records_changed": false,
+  "privacy_pattern_matches": 0,
+  "all_python_ast_parse": true,
+  "data_audio_and_weights_present": false,
+  "output_files": 200
+}

@@ -1,0 +1,14 @@
+{
+  "Expected_2329_clips": true,
+  "Index_2329_clips": true,
+  "No_duplicate_clips": true,
+  "Exact_official_membership": true,
+  "Correct_emotion_mapping": true,
+  "Correct_label_ids": true,
+  "Label_cache_alignment": true,
+  "All_audio_readable": true,
+  "All_audio_16kHz": true,
+  "All_audio_mono": true,
+  "All_audio_finite": true,
+  "Exact_audio_membership": true
+}

@@ -1,0 +1,7 @@
+Test,Exit_Code,Pass
+Evaluation_help,0,True
+Preprocessing_help,0,True
+Synthetic_classification,0,True
+Validation_temperature_scaling,0,True
+Synthetic_audio_training,0,True
+Synthetic_audio_meld,0,True

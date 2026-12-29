@@ -1,0 +1,11 @@
+Run_Set,Model,Batch_Size,Learning_Rate,Max_Epochs,Patience,Optimizer,Gradient_Accumulation,Effective_Batch_Size,Source_Cells,Provenance_Status
+A,CNN,32,0.001,20,5,Adam,,32,"422,425,429,430",Recovered historical source configuration
+A,LSTM,32,0.001,35,7,Adam,,32,"433,440",Recovered historical source configuration
+A,CNN-LSTM,32,0.001,35,7,Adam,,32,442,Recovered historical source configuration
+A,Transformer,32,0.0003,35,7,AdamW,,32,444,Recovered historical source configuration
+A,Wav2Vec2,4,3e-05,15,3,AdamW,4.0,16,"5,10,11,12",Recovered historical source configuration
+B,CNN,32,0.001,20,5,Adam,,32,"24,25",Recovered revision source configuration
+B,LSTM,32,0.001,35,7,Adam,,32,"42,43",Recovered revision source configuration
+B,CNN-LSTM,32,0.001,35,7,Adam,,32,"45,46",Recovered revision source configuration
+B,Transformer,32,0.0003,35,7,AdamW,,32,"55,59",Recovered revision source configuration
+B,Wav2Vec2,2,2e-05,10,2,AdamW,8.0,16,"87,89",Verified against three saved training_config.json records

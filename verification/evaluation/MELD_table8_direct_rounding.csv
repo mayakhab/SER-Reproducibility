@@ -1,0 +1,6 @@
+Model,Macro_F1_mean,Macro_F1_sample_SD,Accuracy_mean,Accuracy_sample_SD,Balanced_Accuracy_mean,Balanced_Accuracy_sample_SD
+CNN,0.115,0.004,0.125,0.008,0.200,0.003
+CNN-LSTM,0.088,0.010,0.086,0.008,0.176,0.007
+LSTM,0.094,0.006,0.100,0.008,0.197,0.013
+Transformer,0.119,0.006,0.130,0.002,0.184,0.017
+Wav2Vec2,0.102,0.011,0.096,0.005,0.205,0.009

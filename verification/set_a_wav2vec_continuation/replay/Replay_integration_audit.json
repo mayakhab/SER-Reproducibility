@@ -1,0 +1,27 @@
+{
+  "previous_archive_sha256": "e93e74060f065de50b460052aaa62bf07a3120de66d416afb76d836eea84e428",
+  "previous_files": 272,
+  "previous_files_byte_identical": 266,
+  "updated_documentation_or_status_files": [
+    "LIMITATIONS.md",
+    "README.md",
+    "splits/Subset_provenance.json",
+    "splits/reconstructed_wav2vec_continuation/README.md",
+    "verification/Manuscript_reconciliation_status.csv",
+    "verification/Set_A_final_recovery_status.json"
+  ],
+  "original_scientific_results_replaced": false,
+  "evidence_csv_checks_passed": true,
+  "live_replay_on_Tesla_T4_reported": true,
+  "standalone_replay_adaptation_full_execution_verified": false,
+  "retraining_performed": false,
+  "private_waveforms_included": false,
+  "dataset_audio_or_model_weights_included": false,
+  "identity_and_path_patterns_passed": true,
+  "all_python_sources_parse": true,
+  "publication_approved": false,
+  "anonymous_mirror_published": false,
+  "publication_hold_recommended": true,
+  "full_historical_test_membership_verified": false,
+  "original_training_membership_verified": false
+}

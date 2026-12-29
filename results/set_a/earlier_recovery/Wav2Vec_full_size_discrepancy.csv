@@ -1,0 +1,4 @@
+Model,Training_Size,Metric,Recovered_Candidate_Mean,Previously_Documented_Mean,Difference,Status
+Wav2Vec2,5402,Accuracy,0.7179333333333333,0.7225,-0.004566666666666719,Requires manuscript reconciliation
+Wav2Vec2,5402,Macro_F1,0.7178999999999999,0.7223,-0.0044000000000001815,Requires manuscript reconciliation
+Wav2Vec2,5402,Balanced_Accuracy,0.7202000000000001,0.7266,-0.006399999999999961,Requires manuscript reconciliation

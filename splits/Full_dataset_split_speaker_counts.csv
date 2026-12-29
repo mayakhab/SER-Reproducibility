@@ -1,0 +1,4 @@
+Split,Total_Samples,CREMA_Samples,RAVDESS_Samples,CREMA_Speakers,RAVDESS_Speakers,Total_Speakers
+train,5402,4742,660,58,15,73
+validation,1406,1230,176,15,4,19
+test,1690,1470,220,18,5,23

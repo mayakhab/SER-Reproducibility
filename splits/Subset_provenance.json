@@ -1,0 +1,110 @@
+{
+  "audit_time_utc": "2026-12-28T19:53:50.187406+00:00",
+  "training_sizes": [
+    400,
+    800,
+    1200,
+    2000,
+    3000,
+    4000,
+    5402
+  ],
+  "training_seeds": [
+    42,
+    123,
+    2026
+  ],
+  "subset_sampling_seed": 42,
+  "stratification": "emotion + corpus",
+  "sampling_direction": "largest to smallest",
+  "historical_wav2vec_source": {
+    "archive": "ITEM_6_CORRECTED_REPRODUCIBILITY (1).zip",
+    "archive_member_folder": "historical_wav2vec2_splits/",
+    "recovery_notebook": "SER_Revision_Run01_Original_Splits.ipynb",
+    "recovery_cell": 103,
+    "all_recovered_hashes_match": true,
+    "exact_membership_reproduced": true,
+    "exact_row_order_reproduced": true
+  },
+  "compact_model_subset_status": {
+    "original_archive_recovered": false,
+    "original_subset_identity_verified": false,
+    "historical_generation_code_available": true,
+    "reconstructed_files_available": true,
+    "warning": "Reconstructed files must not be presented as original compact model training subsets."
+  },
+  "seed_consistency": {
+    "fixed_csv_per_training_size": true,
+    "seed_dependent_training_shuffle": true,
+    "historical_per_run_subset_hashes_available": false,
+    "conclusion": "Fixed membership is supported by historical training code, but per-run historical file identity was not independently verified."
+  },
+  "full_split_assignments_identical": true,
+  "row_order_effect_experiment": true,
+  "row_order_effect_is_historical_cross_model_comparison": false,
+  "environment": {
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scikit_learn": "1.6.1"
+  },
+  "model_retraining_performed": false,
+  "full_split_assignments_identical_scope": "Earlier recovered and revision split only; excludes second-drive continuation reconstruction",
+  "wav2vec_continuation": {
+    "actual_runs_sizes": [
+      3000,
+      4000,
+      5402
+    ],
+    "source": "Recovered continuation cells 4,7,9,10",
+    "reconstructed_folder": "reconstructed_wav2vec_continuation",
+    "historical_csv_files_available": false,
+    "initial_order": "sample_key ascending",
+    "sort_after_each_backward_selection": true,
+    "sampling_seed": 42,
+    "stratification": "emotion + corpus",
+    "full_speaker_assignments_match_recovered_split": false,
+    "earlier_and_continuation_split_algorithms_differ": true,
+    "earlier_shared_rng_reproduces_recovered_split": true,
+    "reconstruction_ravdess_speaker_overlap": {
+      "train": 9,
+      "validation": 1,
+      "test": 1
+    },
+    "shared_files_by_split": {
+      "test": 1514,
+      "train": 5138,
+      "validation": 1274
+    },
+    "label_agreement_cannot_disambiguate_split": true,
+    "sorted_validation_and_test_label_sequences_match": true,
+    "recorded_corpus_emotion_counts_match": true,
+    "historical_sklearn_version_unknown": true,
+    "reconstruction_environment": {
+      "numpy": "2.3.5",
+      "pandas": "2.2.3",
+      "scikit_learn": "1.8.0"
+    },
+    "earlier_2000_overlap_with_reconstructed_3000": 1060,
+    "cross_run_set_nested_membership_verified": false,
+    "per_run_historical_subset_hashes_available": false,
+    "three_seed_original_checkpoint_replay": {
+      "scope": "Set A training size 5402; 60 selected test positions per seed and candidate",
+      "full_test_replayed": false,
+      "validation_membership_verified": false,
+      "training_membership_verified": false,
+      "sampled_test_membership_difference_demonstrated": true,
+      "all_five_reconstructed_RAVDESS_test_actors_represented": true,
+      "unique_different_RAVDESS_positions": 48,
+      "seeds": [
+        42,
+        123,
+        2026
+      ],
+      "continuation_matches": 180,
+      "earlier_matches": 151,
+      "continuation_closer_different_input_comparisons": 144,
+      "earlier_closer_different_input_comparisons": 0,
+      "evidence_folder": "verification/set_a_wav2vec_continuation/replay"
+    }
+  }
+}

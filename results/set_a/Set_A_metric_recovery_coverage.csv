@@ -1,0 +1,16 @@
+Model,Metric,Expected,Recovered,Missing,Coverage_Percent
+CNN,Accuracy,21,21,0,100.0
+CNN,Macro_F1,21,21,0,100.0
+CNN,Balanced_Accuracy,21,21,0,100.0
+CNN-LSTM,Accuracy,21,0,21,0.0
+CNN-LSTM,Macro_F1,21,21,0,100.0
+CNN-LSTM,Balanced_Accuracy,21,21,0,100.0
+LSTM,Accuracy,21,0,21,0.0
+LSTM,Macro_F1,21,21,0,100.0
+LSTM,Balanced_Accuracy,21,21,0,100.0
+Transformer,Accuracy,21,0,21,0.0
+Transformer,Macro_F1,21,21,0,100.0
+Transformer,Balanced_Accuracy,21,21,0,100.0
+Wav2Vec2,Accuracy,21,21,0,100.0
+Wav2Vec2,Macro_F1,21,21,0,100.0
+Wav2Vec2,Balanced_Accuracy,21,21,0,100.0

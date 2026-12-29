@@ -1,0 +1,40 @@
+{
+  "audit": "R3 MELD pipeline verification",
+  "audit_time_utc": "2026-12-28T19:46:40.533462+00:00",
+  "models": [
+    "CNN",
+    "LSTM",
+    "CNN-LSTM",
+    "Transformer",
+    "Wav2Vec2"
+  ],
+  "seeds": [
+    42,
+    123,
+    2026
+  ],
+  "sample_selection_seed": 2026,
+  "meld_unique_clips": 18,
+  "crema_neutral_unique_clips": 10,
+  "meld_live_predictions": 270,
+  "meld_historical_matches": 270,
+  "crema_live_predictions": 150,
+  "crema_neutral_correct": 111,
+  "crema_pipeline_matches": 150,
+  "crema_historical_matches": 150,
+  "device": "cpu",
+  "pytorch": "2.14.1+cpu",
+  "librosa": "0.11.0",
+  "soundfile": "0.14.0",
+  "transformers": "5.24.1",
+  "training_performed": false,
+  "checkpoints_modified": false,
+  "full_meld_rerun_performed": false,
+  "limitations": [
+    "Original MELD video-to-WAV content comparison has not yet been performed.",
+    "Historical checkpoint SHA256 fingerprints are unavailable for direct comparison.",
+    "Live inference agreement is established for the selected samples, not all test clips.",
+    "Small logit differences were observed without any change in predicted labels.",
+    "The cause of numerical logit differences has not been independently established."
+  ]
+}

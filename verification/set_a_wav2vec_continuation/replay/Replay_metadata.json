@@ -1,0 +1,32 @@
+{
+  "Run_Set": "A",
+  "Training_Size": 5402,
+  "Seeds": [
+    42,
+    123,
+    2026
+  ],
+  "Samples_Per_Candidate_Per_Seed": 60,
+  "Different_RAVDESS_Samples": 48,
+  "CREMA_Control_Samples": 12,
+  "Checkpoint_SHA256": {
+    "42": "d6063a8b3b2e020b26ac2ccb12abc03a52275d233a5c95fc28554ec1fa600bd3",
+    "123": "709f21e6461b3f652b92b11df16516af69821993a715412f44d779ad32c0506b",
+    "2026": "3e2f66e567a28e14536f0eda29ff407c1420a98906571ca2efe7ba11cbd3e37f"
+  },
+  "Historical_Probability_SHA256": {
+    "42": "722e89d3b5dc2cbb28360bcf79e8ecb2ad3e4f0669faef0f3be109ac0230050d",
+    "123": "c7c61a9dfd336df5c6ac30ab7716dc8e84cec98a18defd99228f2ec2de3af7c9",
+    "2026": "6e61f36c8a8ac547cccc88a7edd9117c736e297bc6267b011f15c862f10138b4"
+  },
+  "Replay_Input_SHA256": "f62ee5d555b9c2fc811d8a0bf0a66efc5d8fca4d634ff8339ee5da5d575839a4",
+  "Device": "cuda",
+  "GPU": "Tesla T4",
+  "PyTorch": "2.14.1+cu130",
+  "Transformers": "5.24.1",
+  "Batch_Size": 4,
+  "Full_Test_Replayed": false,
+  "Training_Performed": false,
+  "Audio_Included": false,
+  "Weights_Included": false
+}

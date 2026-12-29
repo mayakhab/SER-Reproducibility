@@ -1,0 +1,36 @@
+Model,Training_Size,Accuracy_Mean,Accuracy_SD,Macro_F1_Mean,Macro_F1_SD,Balanced_Accuracy_Mean,Balanced_Accuracy_SD,N_Runs,Provenance
+CNN,400,0.3562,0.0198,0.3181,0.0225,0.3509,0.0229,3,Documented historical master table (cell 12); agreement with earlier aggregate/log evidence
+CNN,800,0.3606,0.0135,0.3545,0.0153,0.3572,0.0137,3,Documented historical master table (cell 12); agreement with earlier aggregate/log evidence
+CNN,1200,0.3805,0.0223,0.3678,0.0174,0.3812,0.0241,3,Documented historical master table (cell 12); agreement with earlier aggregate/log evidence
+CNN,2000,0.3917,0.0318,0.3684,0.03,0.3881,0.0339,3,Documented historical master table (cell 12); agreement with earlier aggregate/log evidence
+CNN,3000,0.4099,0.0255,0.388,0.0297,0.4106,0.0318,3,Documented historical master table (cell 12); agreement with earlier aggregate/log evidence
+CNN,4000,0.3949,0.0279,0.3755,0.0278,0.39,0.0239,3,Documented historical master table (cell 12); agreement with earlier aggregate/log evidence
+CNN,5402,0.4462,0.0491,0.4349,0.0473,0.4444,0.0509,3,Documented historical master table (cell 12); agreement with earlier aggregate/log evidence
+LSTM,400,0.3757,0.0054,0.3648,0.0056,0.372,0.0043,3,Documented historical master table (cell 12); agreement with earlier aggregate/log evidence
+LSTM,800,0.3931,0.0175,0.3765,0.0358,0.395,0.0189,3,Documented historical master table (cell 12); agreement with earlier aggregate/log evidence
+LSTM,1200,0.441,0.0155,0.4408,0.018,0.4415,0.0167,3,Documented historical master table (cell 12); agreement with earlier aggregate/log evidence
+LSTM,2000,0.4878,0.0048,0.4809,0.0047,0.4901,0.0063,3,Documented historical master table (cell 12); agreement with earlier aggregate/log evidence
+LSTM,3000,0.5022,0.0084,0.5001,0.0096,0.5032,0.0105,3,Documented historical master table (cell 12); agreement with earlier aggregate/log evidence
+LSTM,4000,0.5396,0.0062,0.5399,0.0065,0.5411,0.0049,3,Documented historical master table (cell 12); agreement with earlier aggregate/log evidence
+LSTM,5402,0.5568,0.0205,0.5592,0.0192,0.5573,0.019,3,Documented historical master table (cell 12); agreement with earlier aggregate/log evidence
+CNN-LSTM,400,0.426,0.0045,0.414,0.0145,0.4257,0.0078,3,Documented historical master table (cell 12); agreement with earlier aggregate/log evidence
+CNN-LSTM,800,0.4763,0.0151,0.4723,0.0131,0.4762,0.0111,3,Documented historical master table (cell 12); agreement with earlier aggregate/log evidence
+CNN-LSTM,1200,0.5012,0.0105,0.4961,0.0152,0.5038,0.0119,3,Documented historical master table (cell 12); agreement with earlier aggregate/log evidence
+CNN-LSTM,2000,0.5296,0.015,0.5223,0.0178,0.5315,0.0158,3,Documented historical master table (cell 12); agreement with earlier aggregate/log evidence
+CNN-LSTM,3000,0.557,0.0151,0.5528,0.016,0.5554,0.0148,3,Documented historical master table (cell 12); agreement with earlier aggregate/log evidence
+CNN-LSTM,4000,0.5643,0.0176,0.5627,0.0159,0.5661,0.0168,3,Documented historical master table (cell 12); agreement with earlier aggregate/log evidence
+CNN-LSTM,5402,0.6008,0.0045,0.6008,0.0047,0.6017,0.004,3,Documented historical master table (cell 12); agreement with earlier aggregate/log evidence
+Transformer,400,0.3899,0.0031,0.374,0.0082,0.3872,0.0049,3,Documented historical master table (cell 12); agreement with earlier aggregate/log evidence
+Transformer,800,0.3978,0.0061,0.3816,0.0121,0.3964,0.0066,3,Documented historical master table (cell 12); agreement with earlier aggregate/log evidence
+Transformer,1200,0.3996,0.0115,0.3882,0.019,0.4028,0.014,3,Documented historical master table (cell 12); agreement with earlier aggregate/log evidence
+Transformer,2000,0.4391,0.001,0.4269,0.0071,0.4417,0.003,3,Documented historical master table (cell 12); agreement with earlier aggregate/log evidence
+Transformer,3000,0.4649,0.0151,0.4602,0.019,0.4662,0.0148,3,Documented historical master table (cell 12); agreement with earlier aggregate/log evidence
+Transformer,4000,0.4884,0.0215,0.488,0.0191,0.4893,0.0218,3,Documented historical master table (cell 12); agreement with earlier aggregate/log evidence
+Transformer,5402,0.5087,0.0167,0.5059,0.0163,0.5095,0.0181,3,Documented historical master table (cell 12); agreement with earlier aggregate/log evidence
+Wav2Vec2,400,0.5185,0.0091,0.5123,0.0088,0.5193,0.0085,3,Documented historical master table (cell 12); agreement with earlier aggregate/log evidence
+Wav2Vec2,800,0.6114,0.0131,0.6136,0.013,0.6135,0.0127,3,Documented historical master table (cell 12); agreement with earlier aggregate/log evidence
+Wav2Vec2,1200,0.645,0.0134,0.6468,0.0123,0.6476,0.0136,3,Documented historical master table (cell 12); agreement with earlier aggregate/log evidence
+Wav2Vec2,2000,0.6752,0.0117,0.6733,0.0112,0.6786,0.0131,3,Documented historical master table (cell 12); agreement with earlier aggregate/log evidence
+Wav2Vec2,3000,0.6869822485207101,0.015688844477589167,0.6874756076684042,0.015153198644685612,0.6874225179335949,0.016014296880478843,3,Recomputed from original continuation predictions; matches cell 12 documented rounding
+Wav2Vec2,4000,0.719723865877712,0.0009038610838176906,0.717973175350589,0.0006029344025103932,0.7216161763869594,0.002717922341950935,3,Recomputed from original continuation predictions; matches cell 12 documented rounding
+Wav2Vec2,5402,0.7224852071005917,0.0065088757396449815,0.7222875078553557,0.005944562857486445,0.7265636551225496,0.007515047258395523,3,Recomputed from original continuation predictions; matches cell 12 documented rounding

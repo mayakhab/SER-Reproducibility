@@ -1,0 +1,20 @@
+{
+  "Model": "Wav2Vec2",
+  "Training_Size": 5402,
+  "historical_per_seed_recomputed": {
+    "Accuracy_Mean": 0.7179333333333333,
+    "Macro_F1_Mean": 0.7179,
+    "Balanced_Accuracy_Mean": 0.7202,
+    "Macro_F1_SD": 0.02010994778710282
+  },
+  "previously_documented": {
+    "Accuracy_Mean": 0.7225,
+    "Macro_F1_Mean": 0.7223,
+    "Balanced_Accuracy_Mean": 0.7266,
+    "Macro_F1_SD": 0.0059
+  },
+  "status": "UNRESOLVED",
+  "manuscript_verified": false,
+  "missing_individual_metrics_imputed": false,
+  "retraining_performed": false
+}

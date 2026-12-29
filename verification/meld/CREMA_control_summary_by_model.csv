@@ -1,0 +1,6 @@
+Model,Total_Predictions,Neutral_Correct,Pipeline_Matches,Historical_Matches,Neutral_Recognition,Pipeline_Agreement
+CNN,30,22,30,30,0.7333333333333333,1.0
+CNN-LSTM,30,21,30,30,0.7,1.0
+LSTM,30,23,30,30,0.7666666666666667,1.0
+Transformer,30,24,30,30,0.8,1.0
+Wav2Vec2,30,21,30,30,0.7,1.0

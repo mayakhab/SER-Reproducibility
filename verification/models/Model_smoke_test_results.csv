@@ -1,0 +1,6 @@
+Model,Parameters,Expected_Parameters,Parameter_Match,Trainable_Parameters,Valid_Input_Layouts,Constructor,Status
+CNN,93894,93894.0,True,93894.0,"B_64_251, B_251_64",{},PASS
+LSTM,232198,232198.0,True,232198.0,B_64_251,{},PASS
+CNN-LSTM,610630,610630.0,True,610630.0,B_64_251,{},PASS
+Transformer,274310,274310.0,True,274310.0,B_64_251,{},PASS
+Wav2Vec2,94570118,,,,B_64000,Local checkpoint config,PASS

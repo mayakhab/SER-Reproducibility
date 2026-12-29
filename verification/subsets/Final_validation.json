@@ -1,0 +1,12 @@
+{
+  "Recovered_file_hashes_match": true,
+  "All_7_historical_memberships_reproduced": true,
+  "All_7_historical_orders_reproduced": true,
+  "Full_split_assignments_identical": true,
+  "No_validation_speaker_overlap": true,
+  "No_test_speaker_overlap": true,
+  "All_subsets_nested": true,
+  "All_subsets_within_training_set": true,
+  "All_subset_metadata_matches": true,
+  "No_heldout_sample_overlap": true
+}

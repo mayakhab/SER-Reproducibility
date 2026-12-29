@@ -1,0 +1,15 @@
+{
+  "classification_module_sha256": "c9d1ee4171da80d7c27c65dcfe7952fd1ac99265761ac4d37a39b03cf0daed05",
+  "calibration_module_sha256": "39ea042cc32ee99991edee2c8432a88eab3f868342d8db0e89743fff46fcf0b1",
+  "metric_tolerance": 1e-06,
+  "calibration_tolerance": 1e-05,
+  "temperature_tolerance": 0.001,
+  "temperature_fit_dataset": "validation_only",
+  "compact_historical_optimizer_identity_verified": false,
+  "historical_logits_used": true,
+  "new_model_inference_performed": false,
+  "model_retraining_performed": false,
+  "original_arrays_modified": false,
+  "repository_modified": false,
+  "repository_published": false
+}

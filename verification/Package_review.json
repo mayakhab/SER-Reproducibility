@@ -1,0 +1,42 @@
+{
+  "original_archive_sha256": "2448078ea1aa9101dbd71a82ef095e3ebc712314bdf24a8339368bc43129fecd",
+  "path_sanitized_source_files": [
+    "source_archive/meld_evaluation/revision_B/cell_081.py",
+    "source_archive/meld_evaluation/revision_B/cell_078.py",
+    "source_archive/meld_evaluation/revision_B/cell_075.py",
+    "source_archive/meld_evaluation/revision_B/cell_080.py",
+    "source_archive/meld_evaluation/revision_B/cell_076.py",
+    "source_archive/meld_evaluation/revision_B/cell_079.py",
+    "source_archive/meld_evaluation/revision_B/cell_077.py",
+    "source_archive/training/revision_B/transformer/cell_055.py",
+    "source_archive/training/revision_B/transformer/cell_057.py",
+    "source_archive/training/revision_B/transformer/cell_059.py",
+    "source_archive/training/revision_B/wav2vec2/cell_087.py",
+    "source_archive/training/revision_B/wav2vec2/cell_089.py",
+    "source_archive/preprocessing/revision_B/cell_064.py",
+    "source_archive/preprocessing/revision_B/cell_075.py",
+    "source_archive/preprocessing/revision_B/cell_080.py",
+    "source_archive/wav2vec_configuration/revision_B/cell_087.py",
+    "source_archive/wav2vec_configuration/revision_B/cell_089.py",
+    "source_archive/calibration/revision_B/cell_091.py",
+    "source_archive/benchmark/revision_B/cell_092.py",
+    "source_archive/benchmark/revision_B/cell_066.py"
+  ],
+  "edited_documentation": [
+    "README.md",
+    "LIMITATIONS.md"
+  ],
+  "original_scientific_records_edited": false,
+  "new_count_based_metric_comparisons": 90,
+  "new_count_based_metric_comparisons_passed": 90,
+  "wav2vec_confusion_matrix_cells_match": 36,
+  "direct_rounding_differences": 2,
+  "author_identity_email_private_path_secret_pattern_matches": 0,
+  "python_ast_parse": "PASS",
+  "no_audio_weights_or_binary_payload_files_by_extension": true,
+  "historical_training_reexecuted": false,
+  "historical_full_meld_inference_reexecuted": false,
+  "cuda_test_executed": false,
+  "public_release_approved": false,
+  "anonymous_mirror_published": false
+}

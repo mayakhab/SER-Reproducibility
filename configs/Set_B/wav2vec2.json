@@ -1,0 +1,147 @@
+{
+  "run_set": "B",
+  "model": "Wav2Vec2",
+  "seeds": [
+    42,
+    123,
+    2026
+  ],
+  "training_sizes": [
+    5402
+  ],
+  "validation_samples": 1406,
+  "test_samples": 1690,
+  "number_of_classes": 6,
+  "labels": [
+    "angry",
+    "disgust",
+    "fear",
+    "happy",
+    "neutral",
+    "sad"
+  ],
+  "selection_metric": "validation_macro_f1",
+  "training": {
+    "pretrained_model": "facebook/wav2vec2-base",
+    "batch_size": 2,
+    "gradient_accumulation": 8,
+    "effective_batch_size": 16,
+    "learning_rate": 2e-05,
+    "max_epochs": 10,
+    "patience": 2,
+    "optimizer": "AdamW",
+    "weight_decay": 0.01,
+    "scheduler": "linear_with_warmup",
+    "warmup_fraction": 0.1,
+    "gradient_clip": 1.0,
+    "feature_encoder_frozen": true,
+    "gradient_checkpointing": false,
+    "source_cells": [
+      87,
+      89
+    ]
+  },
+  "provenance_status": "Verified against three saved training_config.json records",
+  "manuscript_verified": false,
+  "parameters": null,
+  "best_epochs": {
+    "42": 4,
+    "123": 4,
+    "2026": 3
+  },
+  "training_device": "Tesla T4",
+  "saved_per_seed_configs": [
+    {
+      "model": "facebook/wav2vec2-base",
+      "seed": 42,
+      "training_samples": 5402,
+      "validation_samples": 1406,
+      "held_out_test_samples": 1690,
+      "sampling_rate": 16000,
+      "audio_samples": 64000,
+      "batch_size": 2,
+      "gradient_accumulation": 8,
+      "effective_batch_size": 16,
+      "max_epochs": 10,
+      "early_stopping_patience": 2,
+      "learning_rate": 2e-05,
+      "weight_decay": 0.01,
+      "feature_encoder_frozen": true,
+      "gradient_checkpointing": false,
+      "validation_metric": "macro_f1",
+      "label2id": {
+        "angry": 0,
+        "disgust": 1,
+        "fear": 2,
+        "happy": 3,
+        "neutral": 4,
+        "sad": 5
+      },
+      "torch": "2.11.0+cu130",
+      "gpu": "Tesla T4",
+      "external_test": "MELD \u2014 excluded from training"
+    },
+    {
+      "model": "facebook/wav2vec2-base",
+      "seed": 123,
+      "train_samples": 5402,
+      "validation_samples": 1406,
+      "held_out_test_samples": 1690,
+      "sampling_rate": 16000,
+      "waveform_samples": 64000,
+      "batch_size": 2,
+      "gradient_accumulation": 8,
+      "effective_batch_size": 16,
+      "max_epochs": 10,
+      "early_stopping_patience": 2,
+      "learning_rate": 2e-05,
+      "weight_decay": 0.01,
+      "feature_encoder_frozen": true,
+      "gradient_checkpointing": false,
+      "selection_metric": "validation_macro_f1",
+      "label2id": {
+        "angry": 0,
+        "disgust": 1,
+        "fear": 2,
+        "happy": 3,
+        "neutral": 4,
+        "sad": 5
+      },
+      "torch_version": "2.11.0+cu130",
+      "gpu": "Tesla T4",
+      "external_dataset": "MELD",
+      "external_dataset_used_in_training": false
+    },
+    {
+      "model": "facebook/wav2vec2-base",
+      "seed": 2026,
+      "train_samples": 5402,
+      "validation_samples": 1406,
+      "held_out_test_samples": 1690,
+      "sampling_rate": 16000,
+      "waveform_samples": 64000,
+      "batch_size": 2,
+      "gradient_accumulation": 8,
+      "effective_batch_size": 16,
+      "max_epochs": 10,
+      "early_stopping_patience": 2,
+      "learning_rate": 2e-05,
+      "weight_decay": 0.01,
+      "feature_encoder_frozen": true,
+      "gradient_checkpointing": false,
+      "selection_metric": "validation_macro_f1",
+      "label2id": {
+        "angry": 0,
+        "disgust": 1,
+        "fear": 2,
+        "happy": 3,
+        "neutral": 4,
+        "sad": 5
+      },
+      "torch_version": "2.11.0+cu130",
+      "gpu": "Tesla T4",
+      "external_dataset": "MELD",
+      "external_dataset_used_in_training": false
+    }
+  ]
+}

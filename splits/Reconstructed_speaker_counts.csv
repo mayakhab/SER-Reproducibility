@@ -1,0 +1,8 @@
+Training_Size,CREMA_Samples,RAVDESS_Samples,CREMA_Speakers,RAVDESS_Speakers,Total_Speakers,Provenance
+400,351,49,58,15,73,Reconstructed from revision master order; original compact subset identity unverified
+800,703,97,58,15,73,Reconstructed from revision master order; original compact subset identity unverified
+1200,1054,146,58,15,73,Reconstructed from revision master order; original compact subset identity unverified
+2000,1755,245,58,15,73,Reconstructed from revision master order; original compact subset identity unverified
+3000,2633,367,58,15,73,Reconstructed from revision master order; original compact subset identity unverified
+4000,3511,489,58,15,73,Reconstructed from revision master order; original compact subset identity unverified
+5402,4742,660,58,15,73,Reconstructed from revision master order; original compact subset identity unverified

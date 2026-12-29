@@ -1,0 +1,83 @@
+{
+  "run_set": "A",
+  "model": "Wav2Vec2",
+  "seeds": [
+    42,
+    123,
+    2026
+  ],
+  "training_sizes": [
+    400,
+    800,
+    1200,
+    2000,
+    3000,
+    4000,
+    5402
+  ],
+  "validation_samples": 1406,
+  "test_samples": 1690,
+  "number_of_classes": 6,
+  "labels": [
+    "angry",
+    "disgust",
+    "fear",
+    "happy",
+    "neutral",
+    "sad"
+  ],
+  "selection_metric": "validation_macro_f1",
+  "training": {
+    "pretrained_model": "facebook/wav2vec2-base",
+    "batch_size": 4,
+    "gradient_accumulation": 4,
+    "effective_batch_size": 16,
+    "learning_rate": 3e-05,
+    "max_epochs": 15,
+    "patience": 3,
+    "optimizer": "AdamW",
+    "weight_decay": null,
+    "scheduler": "linear_with_warmup",
+    "warmup_fraction": 0.1,
+    "gradient_clip": 1.0,
+    "feature_encoder_frozen": null,
+    "gradient_checkpointing": null,
+    "source_cells": [
+      5,
+      10,
+      11,
+      12
+    ]
+  },
+  "provenance_status": "Recovered historical source configuration",
+  "manuscript_verified": false,
+  "limitations": [
+    "Historical source recovered; original per-run configuration snapshots unavailable.",
+    "Original compact subset identity unverified.",
+    "Exact historical preprocessing and software environment require further verification."
+  ],
+  "continuation_3000_4000_5402": {
+    "source_cells": [
+      7,
+      8,
+      9,
+      10
+    ],
+    "pretrained_model": "facebook/wav2vec2-base",
+    "batch_size": 4,
+    "gradient_accumulation": 4,
+    "effective_batch_size": 16,
+    "learning_rate": 3e-05,
+    "max_epochs": 15,
+    "patience": 3,
+    "optimizer": "AdamW",
+    "explicit_weight_decay": 0.0,
+    "warmup_fraction": 0.1,
+    "gradient_clip": 1.0,
+    "explicit_feature_freeze_call": false,
+    "explicit_gradient_checkpointing_enable_call": false,
+    "historical_device_report": "Tesla T4",
+    "historical_pytorch_report": "2.11.0+cu128",
+    "original_per_run_config_snapshots_available": false
+  }
+}

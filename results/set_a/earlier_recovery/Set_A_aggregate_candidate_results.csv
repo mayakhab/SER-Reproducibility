@@ -1,0 +1,36 @@
+Model,Training_Size,N_Runs,Accuracy_Mean,Accuracy_SD,Macro_F1_Mean,Macro_F1_SD,Balanced_Accuracy_Mean,Balanced_Accuracy_SD,Source_Cell,Source_Type,Manuscript_Verified
+CNN,400,3,0.3562,0.0198,0.3181,0.0225,0.3509,0.0229,431,Historical aggregate output,False
+CNN,800,3,0.3606,0.0135,0.3545,0.0153,0.3572,0.0137,431,Historical aggregate output,False
+CNN,1200,3,0.3805,0.0223,0.3678,0.0174,0.3812,0.0241,431,Historical aggregate output,False
+CNN,2000,3,0.3917,0.0318,0.3684,0.03,0.3881,0.0339,431,Historical aggregate output,False
+CNN,3000,3,0.4099,0.0255,0.388,0.0297,0.4106,0.0318,431,Historical aggregate output,False
+CNN,4000,3,0.3949,0.0279,0.3755,0.0278,0.39,0.0239,431,Historical aggregate output,False
+CNN,5402,3,0.4462,0.0491,0.4349,0.0473,0.4444,0.0509,431,Historical aggregate output,False
+LSTM,400,3,0.3757,0.0054,0.3648,0.0056,0.372,0.0043,441,Historical aggregate output,False
+LSTM,800,3,0.3931,0.0175,0.3765,0.0358,0.395,0.0189,441,Historical aggregate output,False
+LSTM,1200,3,0.441,0.0155,0.4408,0.018,0.4415,0.0167,441,Historical aggregate output,False
+LSTM,2000,3,0.4878,0.0048,0.4809,0.0047,0.4901,0.0063,441,Historical aggregate output,False
+LSTM,3000,3,0.5022,0.0084,0.5001,0.0096,0.5032,0.0105,441,Historical aggregate output,False
+LSTM,4000,3,0.5396,0.0062,0.5399,0.0065,0.5411,0.0049,441,Historical aggregate output,False
+LSTM,5402,3,0.5568,0.0205,0.5592,0.0192,0.5573,0.019,441,Historical aggregate output,False
+CNN-LSTM,400,3,0.426,0.0045,0.414,0.0145,0.4257,0.0078,443,Historical aggregate output,False
+CNN-LSTM,800,3,0.4763,0.0151,0.4723,0.0131,0.4762,0.0111,443,Historical aggregate output,False
+CNN-LSTM,1200,3,0.5012,0.0105,0.4961,0.0152,0.5038,0.0119,443,Historical aggregate output,False
+CNN-LSTM,2000,3,0.5296,0.015,0.5223,0.0178,0.5315,0.0158,443,Historical aggregate output,False
+CNN-LSTM,3000,3,0.557,0.0151,0.5528,0.016,0.5554,0.0148,443,Historical aggregate output,False
+CNN-LSTM,4000,3,0.5643,0.0176,0.5627,0.0159,0.5661,0.0168,443,Historical aggregate output,False
+CNN-LSTM,5402,3,0.6008,0.0045,0.6008,0.0047,0.6017,0.004,443,Historical aggregate output,False
+Transformer,400,3,0.3899,0.0031,0.374,0.0082,0.3872,0.0049,445,Historical aggregate output,False
+Transformer,800,3,0.3978,0.0061,0.3816,0.0121,0.3964,0.0066,445,Historical aggregate output,False
+Transformer,1200,3,0.3996,0.0115,0.3882,0.019,0.4028,0.014,445,Historical aggregate output,False
+Transformer,2000,3,0.4391,0.001,0.4269,0.0071,0.4417,0.003,445,Historical aggregate output,False
+Transformer,3000,3,0.4649,0.0151,0.4602,0.019,0.4662,0.0148,445,Historical aggregate output,False
+Transformer,4000,3,0.4884,0.0215,0.488,0.0191,0.4893,0.0218,445,Historical aggregate output,False
+Transformer,5402,3,0.5087,0.0167,0.5059,0.0163,0.5095,0.0181,445,Historical aggregate output,False
+Wav2Vec2,400,3,0.5185333333333333,0.009108969938106825,0.5122666666666666,0.00882968478108556,0.5193333333333333,0.008461875284671436,"11,12",Recomputed from historical per-seed outputs,False
+Wav2Vec2,800,3,0.6114333333333333,0.013053862774417904,0.6135666666666667,0.012953892593862811,0.6134666666666667,0.012700524923534974,"11,12",Recomputed from historical per-seed outputs,False
+Wav2Vec2,1200,3,0.6449666666666666,0.013422493558699613,0.6468333333333334,0.012349223997212628,0.6476000000000001,0.013563185466548763,"11,12",Recomputed from historical per-seed outputs,False
+Wav2Vec2,2000,3,0.6751666666666667,0.01166633332857133,0.6733000000000001,0.011153026495081984,0.6786333333333333,0.013085233407674944,"11,12",Recomputed from historical per-seed outputs,False
+Wav2Vec2,3000,3,0.7102333333333334,0.009928914005737638,0.7092,0.009126335518706286,0.7125333333333334,0.011762794452566642,"11,12",Recomputed from historical per-seed outputs,False
+Wav2Vec2,4000,3,0.7118333333333333,0.01398082019530092,0.7109333333333333,0.01324587986255854,0.7150666666666666,0.014950696750764905,"11,12",Recomputed from historical per-seed outputs,False
+Wav2Vec2,5402,3,0.7179333333333333,0.022323156885470586,0.7178999999999999,0.02010994778710282,0.7202000000000001,0.023424559761071252,"11,12",Recomputed from historical per-seed outputs,False

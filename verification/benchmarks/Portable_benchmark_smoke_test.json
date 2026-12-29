@@ -1,0 +1,26 @@
+{
+  "synthetic_model": "Linear(64, 6)",
+  "synthetic_inputs": true,
+  "historical_checkpoint_used": false,
+  "warmups": 3,
+  "timed_runs": 10,
+  "total_operation_calls": 13,
+  "statistics": {
+    "Median_ms": 0.029945000278530642,
+    "P95_ms": 0.04172794983787752,
+    "Mean_ms": 0.03248710027037305,
+    "SD_ms": 0.005740532407256475
+  },
+  "environment": {
+    "device": "cpu",
+    "python": "3.13.18",
+    "platform": "Linux",
+    "architecture": "x86_64",
+    "torch": "2.14.1+cpu",
+    "torch_threads": 2,
+    "torch_interop_threads": 1
+  },
+  "gpu_execution_tested": false,
+  "historical_result_replacement": false,
+  "module_sha256": "2b6d862526bb79e78861c0f317aa4beee9f6dc44a6a051d229e4d4ef17ee548d"
+}

@@ -1,0 +1,16 @@
+Model,Seed,Test_Labels_Match,Validation_Labels_Match
+CNN,42,True,True
+CNN,123,True,True
+CNN,2026,True,True
+LSTM,42,True,True
+LSTM,123,True,True
+LSTM,2026,True,True
+CNN-LSTM,42,True,True
+CNN-LSTM,123,True,True
+CNN-LSTM,2026,True,True
+Transformer,42,True,True
+Transformer,123,True,True
+Transformer,2026,True,True
+Wav2Vec2,42,True,True
+Wav2Vec2,123,True,True
+Wav2Vec2,2026,True,True

@@ -1,0 +1,8 @@
+Training_Size,Common_Samples,Only_Recovered,Only_Reconstructed,Overlap_Percent,Identical_Samples,Identical_Speakers,Common_Speakers
+400,25,375,375,6.25,False,False,72
+800,101,699,699,12.625,False,True,73
+1200,265,935,935,22.083333333333332,False,True,73
+2000,732,1268,1268,36.6,False,True,73
+3000,1663,1337,1337,55.43333333333333,False,True,73
+4000,2984,1016,1016,74.6,False,True,73
+5402,5402,0,0,100.0,True,True,73

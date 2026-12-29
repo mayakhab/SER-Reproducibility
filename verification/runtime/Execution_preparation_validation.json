@@ -1,0 +1,8 @@
+{
+  "Two_portable_entry_points": true,
+  "Six_execution_tests": true,
+  "All_entry_point_tests_pass": true,
+  "Ten_training_model_set_groups": true,
+  "All_candidate_training_sources_present": true,
+  "No_audio_in_staging": true
+}

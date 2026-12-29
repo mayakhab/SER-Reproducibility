@@ -1,0 +1,25 @@
+{
+  "checkpoint_seed": 42,
+  "batch_size": 1,
+  "warmups": 20,
+  "timed_runs": 100,
+  "compact_models": {
+    "threads": 2,
+    "pytorch": "2.11.0+cpu",
+    "logical_cpu_cores": 2,
+    "end_to_end_boundary": "End-to-end includes disk-backed audio file loading, resampling, fixed-length padding/truncation, log-Mel extraction, normalization, model forward, and argmax. Does not include microphone acquisition."
+  },
+  "wav2vec2": {
+    "threads": 2,
+    "pytorch": "2.14.1+cpu",
+    "logical_cpu_cores": 2,
+    "input_source": "cached_64000_sample_waveform",
+    "end_to_end_boundary": "cache read, normalization, tensor creation, model inference and argmax"
+  },
+  "identical_end_to_end_boundaries": false,
+  "identical_software_environment": false,
+  "same_session_hardware_comparison": false,
+  "gpu_historical_results_recovered": false,
+  "gpu_historical_source_verified": false,
+  "historical_benchmark_reexecuted": false
+}

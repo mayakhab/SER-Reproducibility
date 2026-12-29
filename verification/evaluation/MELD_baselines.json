@@ -1,0 +1,7 @@
+{
+  "Uniform_Random_Expected_Accuracy": 0.16666666666666666,
+  "Majority_Class_ID": 4,
+  "Majority_Class_Accuracy": 0.5392872477458136,
+  "Majority_Class_Macro_F1": 0.11678289167828916,
+  "Majority_Class_Balanced_Accuracy": 0.16666666666666666
+}

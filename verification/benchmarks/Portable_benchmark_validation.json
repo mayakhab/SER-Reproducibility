@@ -1,0 +1,12 @@
+{
+  "1000_historical_measurements": true,
+  "10_model_timing_combinations": true,
+  "100_measurements_per_combination": true,
+  "40_historical_statistic_comparisons": true,
+  "All_historical_statistics_match": true,
+  "Actual_CPU_threads_documented": true,
+  "Different_timing_boundaries_documented": true,
+  "Portable_module_syntax_valid": true,
+  "CPU_smoke_test_passed": true,
+  "Warmups_excluded": true
+}

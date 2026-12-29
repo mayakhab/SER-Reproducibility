@@ -1,0 +1,106 @@
+Model,Training_Size,Metric,Available_Individual_Values,Mean_Difference,SD_Difference,Status
+CNN,400,Accuracy,3,0.0,6.312125178681294e-06,Consistent within rounding tolerance
+CNN,400,Macro_F1,3,5.551115123125783e-17,3.464000156204461e-05,Consistent within rounding tolerance
+CNN,400,Balanced_Accuracy,3,3.333333333332966e-05,2.37386504408528e-05,Consistent within rounding tolerance
+CNN,800,Accuracy,3,6.666666666665932e-05,2.026211926457744e-05,Consistent within rounding tolerance
+CNN,800,Macro_F1,3,5.551115123125783e-17,9.80078250530439e-06,Consistent within rounding tolerance
+CNN,800,Balanced_Accuracy,3,5.551115123125783e-17,2.91660343955287e-05,Consistent within rounding tolerance
+CNN,1200,Accuracy,3,3.333333333332966e-05,3.560390818261802e-05,Consistent within rounding tolerance
+CNN,1200,Macro_F1,3,3.333333333338517e-05,3.5978129526700875e-05,Consistent within rounding tolerance
+CNN,1200,Balanced_Accuracy,3,0.0,5.393587328123006e-06,Consistent within rounding tolerance
+CNN,2000,Accuracy,3,0.0,4.2008879653623876e-05,Consistent within rounding tolerance
+CNN,2000,Macro_F1,3,0.0,1.8839248621480703e-05,Consistent within rounding tolerance
+CNN,2000,Balanced_Accuracy,3,5.551115123125783e-17,3.9799645843545395e-05,Consistent within rounding tolerance
+CNN,3000,Accuracy,3,3.333333333332966e-05,1.9353749692040817e-05,Consistent within rounding tolerance
+CNN,3000,Macro_F1,3,3.333333333327415e-05,4.2398388721092556e-05,Consistent within rounding tolerance
+CNN,3000,Balanced_Accuracy,3,0.0,2.7032535252179135e-05,Consistent within rounding tolerance
+CNN,4000,Accuracy,3,3.333333333327415e-05,5.973651700276472e-07,Consistent within rounding tolerance
+CNN,4000,Macro_F1,3,3.333333333338517e-05,1.4692131751817966e-05,Consistent within rounding tolerance
+CNN,4000,Balanced_Accuracy,3,3.333333333327415e-05,1.4918635306549605e-05,Consistent within rounding tolerance
+CNN,5402,Accuracy,3,3.333333333332966e-05,2.1045936454133773e-06,Consistent within rounding tolerance
+CNN,5402,Macro_F1,3,3.333333333327415e-05,3.2265246165154304e-05,Consistent within rounding tolerance
+CNN,5402,Balanced_Accuracy,3,3.333333333327415e-05,5.1185789276125826e-05,Consistent within rounding tolerance
+LSTM,400,Accuracy,0,,,Individual values unavailable
+LSTM,400,Macro_F1,3,3.333333333332966e-05,4.476158339158237e-05,Consistent within rounding tolerance
+LSTM,400,Balanced_Accuracy,3,5.551115123125783e-17,9.292285283046472e-06,Consistent within rounding tolerance
+LSTM,800,Accuracy,0,,,Individual values unavailable
+LSTM,800,Macro_F1,3,0.0,4.06655542919826e-05,Consistent within rounding tolerance
+LSTM,800,Balanced_Accuracy,3,0.0,2.168068645066676e-05,Consistent within rounding tolerance
+LSTM,1200,Accuracy,0,,,Individual values unavailable
+LSTM,1200,Macro_F1,3,3.333333333332966e-05,1.491358560283193e-05,Consistent within rounding tolerance
+LSTM,1200,Balanced_Accuracy,3,3.333333333332966e-05,1.4277560341207501e-05,Consistent within rounding tolerance
+LSTM,2000,Accuracy,0,,,Individual values unavailable
+LSTM,2000,Macro_F1,3,5.551115123125783e-17,1.3850194455993989e-05,Consistent within rounding tolerance
+LSTM,2000,Balanced_Accuracy,3,6.666666666665932e-05,2.639971337042163e-05,Consistent within rounding tolerance
+LSTM,3000,Accuracy,0,,,Individual values unavailable
+LSTM,3000,Macro_F1,3,3.333333333332966e-05,1.786532102282523e-05,Consistent within rounding tolerance
+LSTM,3000,Balanced_Accuracy,3,0.0,1.3324878457831105e-05,Consistent within rounding tolerance
+LSTM,4000,Accuracy,0,,,Individual values unavailable
+LSTM,4000,Macro_F1,3,1.1102230246251565e-16,1.843539509292693e-05,Consistent within rounding tolerance
+LSTM,4000,Balanced_Accuracy,3,3.3333333333440684e-05,6.023416544419062e-05,Consistent within rounding tolerance
+LSTM,5402,Accuracy,0,,,Individual values unavailable
+LSTM,5402,Macro_F1,3,0.0,4.2755939331964865e-05,Consistent within rounding tolerance
+LSTM,5402,Balanced_Accuracy,3,3.333333333332966e-05,3.925768861099896e-05,Consistent within rounding tolerance
+CNN-LSTM,400,Accuracy,0,,,Individual values unavailable
+CNN-LSTM,400,Macro_F1,3,3.333333333332966e-05,4.0977441979927684e-05,Consistent within rounding tolerance
+CNN-LSTM,400,Balanced_Accuracy,3,5.551115123125783e-17,6.193360440036669e-05,Consistent within rounding tolerance
+CNN-LSTM,800,Accuracy,0,,,Individual values unavailable
+CNN-LSTM,800,Macro_F1,3,0.0,6.658141545359299e-05,Consistent within rounding tolerance
+CNN-LSTM,800,Balanced_Accuracy,3,6.666666666665932e-05,5.707172904911503e-06,Consistent within rounding tolerance
+CNN-LSTM,1200,Accuracy,0,,,Individual values unavailable
+CNN-LSTM,1200,Macro_F1,3,6.666666666671484e-05,2.2933968209388686e-05,Consistent within rounding tolerance
+CNN-LSTM,1200,Balanced_Accuracy,3,6.666666666677035e-05,6.938998473314008e-05,Consistent within rounding tolerance
+CNN-LSTM,2000,Accuracy,0,,,Individual values unavailable
+CNN-LSTM,2000,Macro_F1,3,3.333333333332966e-05,4.9976525837099744e-05,Consistent within rounding tolerance
+CNN-LSTM,2000,Balanced_Accuracy,3,0.0,2.3716377640203845e-05,Consistent within rounding tolerance
+CNN-LSTM,3000,Accuracy,0,,,Individual values unavailable
+CNN-LSTM,3000,Macro_F1,3,3.333333333332966e-05,4.495899932144276e-05,Consistent within rounding tolerance
+CNN-LSTM,3000,Balanced_Accuracy,3,3.333333333332966e-05,7.659639754988706e-06,Consistent within rounding tolerance
+CNN-LSTM,4000,Accuracy,0,,,Individual values unavailable
+CNN-LSTM,4000,Macro_F1,3,0.0,3.084753365828821e-05,Consistent within rounding tolerance
+CNN-LSTM,4000,Balanced_Accuracy,3,3.333333333332966e-05,1.627772711508893e-05,Consistent within rounding tolerance
+CNN-LSTM,5402,Accuracy,0,,,Individual values unavailable
+CNN-LSTM,5402,Macro_F1,3,0.0,1.2748667179252743e-05,Consistent within rounding tolerance
+CNN-LSTM,5402,Balanced_Accuracy,3,3.333333333332966e-05,1.711997000499333e-05,Consistent within rounding tolerance
+Transformer,400,Accuracy,0,,,Individual values unavailable
+Transformer,400,Macro_F1,3,5.551115123125783e-17,7.165453490072006e-05,Consistent within rounding tolerance
+Transformer,400,Balanced_Accuracy,3,3.333333333332966e-05,1.155101096726209e-05,Consistent within rounding tolerance
+Transformer,800,Accuracy,0,,,Individual values unavailable
+Transformer,800,Macro_F1,3,0.0,4.9688800698974994e-05,Consistent within rounding tolerance
+Transformer,800,Balanced_Accuracy,3,3.333333333327415e-05,3.773413116067454e-05,Consistent within rounding tolerance
+Transformer,1200,Accuracy,0,,,Individual values unavailable
+Transformer,1200,Macro_F1,3,3.333333333327415e-05,3.269117422267237e-05,Consistent within rounding tolerance
+Transformer,1200,Balanced_Accuracy,3,6.666666666671484e-05,2.081785536541675e-05,Consistent within rounding tolerance
+Transformer,2000,Accuracy,0,,,Individual values unavailable
+Transformer,2000,Macro_F1,3,3.333333333332966e-05,4.2852323117127146e-05,Consistent within rounding tolerance
+Transformer,2000,Balanced_Accuracy,3,3.333333333332966e-05,5.341339050796059e-05,Consistent within rounding tolerance
+Transformer,3000,Accuracy,0,,,Individual values unavailable
+Transformer,3000,Macro_F1,3,3.333333333332966e-05,5.789425233891643e-05,Consistent within rounding tolerance
+Transformer,3000,Balanced_Accuracy,3,3.333333333338517e-05,9.34980018345126e-06,Consistent within rounding tolerance
+Transformer,4000,Accuracy,0,,,Individual values unavailable
+Transformer,4000,Macro_F1,3,3.333333333332966e-05,7.361481170599718e-05,Consistent within rounding tolerance
+Transformer,4000,Balanced_Accuracy,3,3.333333333332966e-05,1.9198055780076523e-05,Consistent within rounding tolerance
+Transformer,5402,Accuracy,0,,,Individual values unavailable
+Transformer,5402,Macro_F1,3,0.0,1.0732662881846045e-05,Consistent within rounding tolerance
+Transformer,5402,Balanced_Accuracy,3,6.66666666665483e-05,8.749812869936896e-06,Consistent within rounding tolerance
+Wav2Vec2,400,Accuracy,3,0.0,0.0,Consistent within rounding tolerance
+Wav2Vec2,400,Macro_F1,3,0.0,0.0,Consistent within rounding tolerance
+Wav2Vec2,400,Balanced_Accuracy,3,0.0,0.0,Consistent within rounding tolerance
+Wav2Vec2,800,Accuracy,3,0.0,0.0,Consistent within rounding tolerance
+Wav2Vec2,800,Macro_F1,3,0.0,0.0,Consistent within rounding tolerance
+Wav2Vec2,800,Balanced_Accuracy,3,0.0,0.0,Consistent within rounding tolerance
+Wav2Vec2,1200,Accuracy,3,0.0,0.0,Consistent within rounding tolerance
+Wav2Vec2,1200,Macro_F1,3,0.0,0.0,Consistent within rounding tolerance
+Wav2Vec2,1200,Balanced_Accuracy,3,0.0,0.0,Consistent within rounding tolerance
+Wav2Vec2,2000,Accuracy,3,0.0,0.0,Consistent within rounding tolerance
+Wav2Vec2,2000,Macro_F1,3,0.0,0.0,Consistent within rounding tolerance
+Wav2Vec2,2000,Balanced_Accuracy,3,0.0,0.0,Consistent within rounding tolerance
+Wav2Vec2,3000,Accuracy,3,0.0,0.0,Consistent within rounding tolerance
+Wav2Vec2,3000,Macro_F1,3,0.0,0.0,Consistent within rounding tolerance
+Wav2Vec2,3000,Balanced_Accuracy,3,0.0,0.0,Consistent within rounding tolerance
+Wav2Vec2,4000,Accuracy,3,0.0,0.0,Consistent within rounding tolerance
+Wav2Vec2,4000,Macro_F1,3,0.0,0.0,Consistent within rounding tolerance
+Wav2Vec2,4000,Balanced_Accuracy,3,0.0,0.0,Consistent within rounding tolerance
+Wav2Vec2,5402,Accuracy,3,0.0,0.0,Consistent within rounding tolerance
+Wav2Vec2,5402,Macro_F1,3,0.0,0.0,Consistent within rounding tolerance
+Wav2Vec2,5402,Balanced_Accuracy,3,0.0,0.0,Consistent within rounding tolerance

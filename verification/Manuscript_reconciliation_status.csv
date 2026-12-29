@@ -1,0 +1,8 @@
+Table,Subject,Status
+2,Training configurations,Core settings recovered
+4,Set A full-size results,Original numeric results verified; live replay demonstrates differing test membership at sampled positions; common-split comparison requires correction or qualification
+5,Original Wav2Vec calibration,Original calibration numbers verified; continuation evaluation split caveat applies
+6,Set B calibration,Recomputed and consistent with reported means
+7,GPU latency,Historical provenance unverified
+8,MELD classification,Consistent with manuscript rounding
+9,Windows CPU latency,Final Windows measurements require recovery

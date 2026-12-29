@@ -1,0 +1,18 @@
+{
+  "Set_A": [
+    "Original per-run configuration snapshots unavailable.",
+    "Wav2Vec feature freezing and gradient checkpointing require full source inspection.",
+    "Wav2Vec implicit optimizer defaults require historical software-version verification.",
+    "Original preprocessing cache identity not verified.",
+    "Original compact training subset files unavailable.",
+    "Continuation source (3000/4000/5402) explicitly sets weight decay 0.0 and contains no explicit feature-freezing or gradient-checkpointing enable call; earlier small-budget settings remain qualified."
+  ],
+  "Set_B": [
+    "Compact configurations are recovered from source and associated result records.",
+    "Wav2Vec test metrics require separate evaluation record verification.",
+    "Exact historical checkpoint hashes unavailable."
+  ],
+  "manuscript_reconciliation_pending": true,
+  "repository_published": false,
+  "retraining_performed": false
+}

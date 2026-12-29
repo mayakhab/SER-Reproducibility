@@ -1,0 +1,9 @@
+{
+  "Four_compact_architectures_recovered": true,
+  "Five_models_tested": true,
+  "All_models_pass": true,
+  "All_compact_parameter_counts_match": true,
+  "Wav2Vec_output_shape_correct": true,
+  "Wav2Vec_logits_finite": true,
+  "Architecture_source_syntax_valid": true
+}

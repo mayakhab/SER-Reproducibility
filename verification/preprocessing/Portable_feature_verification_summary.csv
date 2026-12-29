@@ -1,0 +1,6 @@
+Dataset,Feature_Type,Samples,Mean_Abs_Difference,Max_Abs_Difference,All_Finite,All_Shapes_Match
+CREMA-D,LogMel,20,1.1213978405202764e-07,9.5367431640625e-07,True,True
+CREMA-D,Waveform,20,0.0,0.0,True,True
+MELD,LogMel,20,1.6756860347922848e-07,1.519918441772461e-06,True,True
+RAVDESS,LogMel,20,1.7940558412606371e-07,1.2516975402832031e-06,True,True
+RAVDESS,Waveform,20,0.0,0.0,True,True

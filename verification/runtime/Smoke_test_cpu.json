@@ -1,0 +1,44 @@
+{
+  "device": "cpu",
+  "synthetic_inputs_only": true,
+  "historical_weights_loaded": false,
+  "training_performed": false,
+  "results": {
+    "CNN": {
+      "parameters": 93894,
+      "status": "PASS"
+    },
+    "LSTM": {
+      "parameters": 232198,
+      "status": "PASS"
+    },
+    "CNN-LSTM": {
+      "parameters": 610630,
+      "status": "PASS"
+    },
+    "Transformer": {
+      "parameters": 274310,
+      "status": "PASS"
+    },
+    "Wav2Vec2": {
+      "parameters": 94570118,
+      "status": "PASS"
+    },
+    "Training_preprocessing": {
+      "status": "PASS"
+    },
+    "MELD_preprocessing": {
+      "status": "PASS"
+    },
+    "Classification": {
+      "status": "PASS"
+    },
+    "Calibration": {
+      "status": "PASS"
+    },
+    "Benchmark": {
+      "status": "PASS",
+      "device": "cpu"
+    }
+  }
+}

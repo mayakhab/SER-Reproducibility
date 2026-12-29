@@ -1,0 +1,15 @@
+{
+  "input_sha256": {
+    "lstm_all_runs_results.csv": "1d4da3c2b555bc3b0c0103b02e59273b7481b3b5dbadbd6458ec095cc291650c",
+    "lstm_final_mean_sd.csv": "300ad06c2002ba43bb12fdc4fa4864da59de024704a61e807ad6191a3845f4fe"
+  },
+  "candidate_rows": 21,
+  "candidate_max_recorded_best_epoch": 20,
+  "candidate_aggregate_values_internally_reproduced": 42,
+  "candidate_both_macro_f1_and_balanced_accuracy_match_final_rows_at_4_decimals": 2,
+  "candidate_rows_not_matching_both_final_metrics": 19,
+  "candidate_accepted_as_final_accuracy_rows": 0,
+  "conclusion": "Earlier/nonmatching candidate; matching rounded metrics for two runs do not establish historical identity. No final accuracy values imputed.",
+  "set_a_missing_individual_accuracy_values_remaining": 63,
+  "historical_result_values_replaced": false
+}

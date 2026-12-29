@@ -1,0 +1,106 @@
+Model,Training_Size,Seed,Best_Epoch,Best_Val_Macro_F1,Accuracy,Macro_F1,Balanced_Accuracy,Source_Cell,Source,Complete_Metrics,Run_Set,Verification_Status,Missing_Metrics
+CNN,400,42,19.0,0.3375,0.3787,0.3441,0.3761,431,Historical individual result table,True,A,"Original test predictions, metrics and histories independently verified at documented precision; exact historical filename mapping unavailable",
+CNN,400,123,12.0,0.324,0.3414,0.3042,0.3314,431,Historical individual result table,True,A,"Original test predictions, metrics and histories independently verified at documented precision; exact historical filename mapping unavailable",
+CNN,400,2026,7.0,0.2965,0.3485,0.306,0.3453,431,Historical individual result table,True,A,"Original test predictions, metrics and histories independently verified at documented precision; exact historical filename mapping unavailable",
+CNN,800,42,9.0,0.3608,0.3485,0.3418,0.3444,431,Historical individual result table,True,A,"Original test predictions, metrics and histories independently verified at documented precision; exact historical filename mapping unavailable",
+CNN,800,123,8.0,0.3641,0.3751,0.3715,0.3717,431,Historical individual result table,True,A,"Original test predictions, metrics and histories independently verified at documented precision; exact historical filename mapping unavailable",
+CNN,800,2026,6.0,0.3576,0.358,0.3502,0.3555,431,Historical individual result table,True,A,"Original test predictions, metrics and histories independently verified at documented precision; exact historical filename mapping unavailable",
+CNN,1200,42,6.0,0.3658,0.3645,0.3577,0.3585,431,Historical individual result table,True,A,"Original test predictions, metrics and histories independently verified at documented precision; exact historical filename mapping unavailable",
+CNN,1200,123,7.0,0.3854,0.371,0.3577,0.3786,431,Historical individual result table,True,A,"Original test predictions, metrics and histories independently verified at documented precision; exact historical filename mapping unavailable",
+CNN,1200,2026,11.0,0.3691,0.4059,0.3879,0.4065,431,Historical individual result table,True,A,"Original test predictions, metrics and histories independently verified at documented precision; exact historical filename mapping unavailable",
+CNN,2000,42,7.0,0.3584,0.3568,0.3405,0.35,431,Historical individual result table,True,A,"Original test predictions, metrics and histories independently verified at documented precision; exact historical filename mapping unavailable",
+CNN,2000,123,12.0,0.3925,0.4189,0.4001,0.4151,431,Historical individual result table,True,A,"Original test predictions, metrics and histories independently verified at documented precision; exact historical filename mapping unavailable",
+CNN,2000,2026,9.0,0.3694,0.3994,0.3646,0.3992,431,Historical individual result table,True,A,"Original test predictions, metrics and histories independently verified at documented precision; exact historical filename mapping unavailable",
+CNN,3000,42,2.0,0.3368,0.3811,0.3539,0.3762,431,Historical individual result table,True,A,"Original test predictions, metrics and histories independently verified at documented precision; exact historical filename mapping unavailable",
+CNN,3000,123,10.0,0.4093,0.4296,0.4027,0.439,431,Historical individual result table,True,A,"Original test predictions, metrics and histories independently verified at documented precision; exact historical filename mapping unavailable",
+CNN,3000,2026,7.0,0.416,0.4189,0.4075,0.4166,431,Historical individual result table,True,A,"Original test predictions, metrics and histories independently verified at documented precision; exact historical filename mapping unavailable",
+CNN,4000,42,10.0,0.3931,0.3976,0.3713,0.388,431,Historical individual result table,True,A,"Original test predictions, metrics and histories independently verified at documented precision; exact historical filename mapping unavailable",
+CNN,4000,123,10.0,0.4332,0.4213,0.4051,0.4149,431,Historical individual result table,True,A,"Original test predictions, metrics and histories independently verified at documented precision; exact historical filename mapping unavailable",
+CNN,4000,2026,1.0,0.3553,0.3657,0.35,0.3672,431,Historical individual result table,True,A,"Original test predictions, metrics and histories independently verified at documented precision; exact historical filename mapping unavailable",
+CNN,5402,42,7.0,0.3995,0.4278,0.4181,0.4298,431,Historical individual result table,True,A,"Original test predictions, metrics and histories independently verified at documented precision; exact historical filename mapping unavailable",
+CNN,5402,123,20.0,0.4603,0.5018,0.4883,0.5011,431,Historical individual result table,True,A,"Original test predictions, metrics and histories independently verified at documented precision; exact historical filename mapping unavailable",
+CNN,5402,2026,4.0,0.4054,0.4089,0.3982,0.4024,431,Historical individual result table,True,A,"Original test predictions, metrics and histories independently verified at documented precision; exact historical filename mapping unavailable",
+LSTM,400,42,,,,0.3696,0.3769,440,Historical final training output,False,A,Historical logged results; aggregate corroboration; original predictions unavailable,Accuracy
+LSTM,400,123,,,,0.3586,0.3703,440,Historical final training output,False,A,Historical logged results; aggregate corroboration; original predictions unavailable,Accuracy
+LSTM,400,2026,,,,0.3663,0.3688,440,Historical final training output,False,A,Historical logged results; aggregate corroboration; original predictions unavailable,Accuracy
+LSTM,800,42,,,,0.3357,0.3752,440,Historical final training output,False,A,Historical logged results; aggregate corroboration; original predictions unavailable,Accuracy
+LSTM,800,123,,,,0.4024,0.4129,440,Historical final training output,False,A,Historical logged results; aggregate corroboration; original predictions unavailable,Accuracy
+LSTM,800,2026,,,,0.3914,0.3969,440,Historical final training output,False,A,Historical logged results; aggregate corroboration; original predictions unavailable,Accuracy
+LSTM,1200,42,,,,0.4513,0.451,440,Historical final training output,False,A,Historical logged results; aggregate corroboration; original predictions unavailable,Accuracy
+LSTM,1200,123,,,,0.451,0.4512,440,Historical final training output,False,A,Historical logged results; aggregate corroboration; original predictions unavailable,Accuracy
+LSTM,1200,2026,,,,0.42,0.4222,440,Historical final training output,False,A,Historical logged results; aggregate corroboration; original predictions unavailable,Accuracy
+LSTM,2000,42,,,,0.4833,0.496,440,Historical final training output,False,A,Historical logged results; aggregate corroboration; original predictions unavailable,Accuracy
+LSTM,2000,123,,,,0.4839,0.4907,440,Historical final training output,False,A,Historical logged results; aggregate corroboration; original predictions unavailable,Accuracy
+LSTM,2000,2026,,,,0.4755,0.4834,440,Historical final training output,False,A,Historical logged results; aggregate corroboration; original predictions unavailable,Accuracy
+LSTM,3000,42,,,,0.5018,0.5005,440,Historical final training output,False,A,Historical logged results; aggregate corroboration; original predictions unavailable,Accuracy
+LSTM,3000,123,,,,0.5087,0.5148,440,Historical final training output,False,A,Historical logged results; aggregate corroboration; original predictions unavailable,Accuracy
+LSTM,3000,2026,,,,0.4897,0.4943,440,Historical final training output,False,A,Historical logged results; aggregate corroboration; original predictions unavailable,Accuracy
+LSTM,4000,42,,,,0.5454,0.5451,440,Historical final training output,False,A,Historical logged results; aggregate corroboration; original predictions unavailable,Accuracy
+LSTM,4000,123,,,,0.5416,0.5424,440,Historical final training output,False,A,Historical logged results; aggregate corroboration; original predictions unavailable,Accuracy
+LSTM,4000,2026,,,,0.5327,0.5357,440,Historical final training output,False,A,Historical logged results; aggregate corroboration; original predictions unavailable,Accuracy
+LSTM,5402,42,,,,0.5722,0.5696,440,Historical final training output,False,A,Historical logged results; aggregate corroboration; original predictions unavailable,Accuracy
+LSTM,5402,123,,,,0.5372,0.5354,440,Historical final training output,False,A,Historical logged results; aggregate corroboration; original predictions unavailable,Accuracy
+LSTM,5402,2026,,,,0.5682,0.567,440,Historical final training output,False,A,Historical logged results; aggregate corroboration; original predictions unavailable,Accuracy
+CNN-LSTM,400,42,,,,0.4044,0.4286,442,Historical final training output,False,A,Historical logged results; aggregate corroboration; original predictions unavailable,Accuracy
+CNN-LSTM,400,123,,,,0.4306,0.4317,442,Historical final training output,False,A,Historical logged results; aggregate corroboration; original predictions unavailable,Accuracy
+CNN-LSTM,400,2026,,,,0.4069,0.4168,442,Historical final training output,False,A,Historical logged results; aggregate corroboration; original predictions unavailable,Accuracy
+CNN-LSTM,800,42,,,,0.4585,0.4638,442,Historical final training output,False,A,Historical logged results; aggregate corroboration; original predictions unavailable,Accuracy
+CNN-LSTM,800,123,,,,0.474,0.4793,442,Historical final training output,False,A,Historical logged results; aggregate corroboration; original predictions unavailable,Accuracy
+CNN-LSTM,800,2026,,,,0.4844,0.4853,442,Historical final training output,False,A,Historical logged results; aggregate corroboration; original predictions unavailable,Accuracy
+CNN-LSTM,1200,42,,,,0.4796,0.4903,442,Historical final training output,False,A,Historical logged results; aggregate corroboration; original predictions unavailable,Accuracy
+CNN-LSTM,1200,123,,,,0.4995,0.5083,442,Historical final training output,False,A,Historical logged results; aggregate corroboration; original predictions unavailable,Accuracy
+CNN-LSTM,1200,2026,,,,0.5094,0.5126,442,Historical final training output,False,A,Historical logged results; aggregate corroboration; original predictions unavailable,Accuracy
+CNN-LSTM,2000,42,,,,0.5085,0.521,442,Historical final training output,False,A,Historical logged results; aggregate corroboration; original predictions unavailable,Accuracy
+CNN-LSTM,2000,123,,,,0.5423,0.5497,442,Historical final training output,False,A,Historical logged results; aggregate corroboration; original predictions unavailable,Accuracy
+CNN-LSTM,2000,2026,,,,0.516,0.5238,442,Historical final training output,False,A,Historical logged results; aggregate corroboration; original predictions unavailable,Accuracy
+CNN-LSTM,3000,42,,,,0.5607,0.5633,442,Historical final training output,False,A,Historical logged results; aggregate corroboration; original predictions unavailable,Accuracy
+CNN-LSTM,3000,123,,,,0.5632,0.5645,442,Historical final training output,False,A,Historical logged results; aggregate corroboration; original predictions unavailable,Accuracy
+CNN-LSTM,3000,2026,,,,0.5344,0.5383,442,Historical final training output,False,A,Historical logged results; aggregate corroboration; original predictions unavailable,Accuracy
+CNN-LSTM,4000,42,,,,0.5618,0.5642,442,Historical final training output,False,A,Historical logged results; aggregate corroboration; original predictions unavailable,Accuracy
+CNN-LSTM,4000,123,,,,0.579,0.5838,442,Historical final training output,False,A,Historical logged results; aggregate corroboration; original predictions unavailable,Accuracy
+CNN-LSTM,4000,2026,,,,0.5473,0.5504,442,Historical final training output,False,A,Historical logged results; aggregate corroboration; original predictions unavailable,Accuracy
+CNN-LSTM,5402,42,,,,0.6053,0.6061,442,Historical final training output,False,A,Historical logged results; aggregate corroboration; original predictions unavailable,Accuracy
+CNN-LSTM,5402,123,,,,0.6012,0.6008,442,Historical final training output,False,A,Historical logged results; aggregate corroboration; original predictions unavailable,Accuracy
+CNN-LSTM,5402,2026,,,,0.5959,0.5983,442,Historical final training output,False,A,Historical logged results; aggregate corroboration; original predictions unavailable,Accuracy
+Transformer,400,42,,,,0.3814,0.3929,444,Historical final training output,False,A,Historical logged results; aggregate corroboration; original predictions unavailable,Accuracy
+Transformer,400,123,,,,0.3753,0.3842,444,Historical final training output,False,A,Historical logged results; aggregate corroboration; original predictions unavailable,Accuracy
+Transformer,400,2026,,,,0.3653,0.3846,444,Historical final training output,False,A,Historical logged results; aggregate corroboration; original predictions unavailable,Accuracy
+Transformer,800,42,,,,0.3891,0.4005,444,Historical final training output,False,A,Historical logged results; aggregate corroboration; original predictions unavailable,Accuracy
+Transformer,800,123,,,,0.3677,0.3888,444,Historical final training output,False,A,Historical logged results; aggregate corroboration; original predictions unavailable,Accuracy
+Transformer,800,2026,,,,0.388,0.3998,444,Historical final training output,False,A,Historical logged results; aggregate corroboration; original predictions unavailable,Accuracy
+Transformer,1200,42,,,,0.394,0.4102,444,Historical final training output,False,A,Historical logged results; aggregate corroboration; original predictions unavailable,Accuracy
+Transformer,1200,123,,,,0.4036,0.4117,444,Historical final training output,False,A,Historical logged results; aggregate corroboration; original predictions unavailable,Accuracy
+Transformer,1200,2026,,,,0.3669,0.3867,444,Historical final training output,False,A,Historical logged results; aggregate corroboration; original predictions unavailable,Accuracy
+Transformer,2000,42,,,,0.4239,0.4386,444,Historical final training output,False,A,Historical logged results; aggregate corroboration; original predictions unavailable,Accuracy
+Transformer,2000,123,,,,0.4219,0.4447,444,Historical final training output,False,A,Historical logged results; aggregate corroboration; original predictions unavailable,Accuracy
+Transformer,2000,2026,,,,0.435,0.4419,444,Historical final training output,False,A,Historical logged results; aggregate corroboration; original predictions unavailable,Accuracy
+Transformer,3000,42,,,,0.4789,0.4794,444,Historical final training output,False,A,Historical logged results; aggregate corroboration; original predictions unavailable,Accuracy
+Transformer,3000,123,,,,0.4608,0.4689,444,Historical final training output,False,A,Historical logged results; aggregate corroboration; original predictions unavailable,Accuracy
+Transformer,3000,2026,,,,0.4408,0.4502,444,Historical final training output,False,A,Historical logged results; aggregate corroboration; original predictions unavailable,Accuracy
+Transformer,4000,42,,,,0.4722,0.47,444,Historical final training output,False,A,Historical logged results; aggregate corroboration; original predictions unavailable,Accuracy
+Transformer,4000,123,,,,0.5091,0.5129,444,Historical final training output,False,A,Historical logged results; aggregate corroboration; original predictions unavailable,Accuracy
+Transformer,4000,2026,,,,0.4826,0.4849,444,Historical final training output,False,A,Historical logged results; aggregate corroboration; original predictions unavailable,Accuracy
+Transformer,5402,42,,,,0.5239,0.5291,444,Historical final training output,False,A,Historical logged results; aggregate corroboration; original predictions unavailable,Accuracy
+Transformer,5402,123,,,,0.5017,0.5057,444,Historical final training output,False,A,Historical logged results; aggregate corroboration; original predictions unavailable,Accuracy
+Transformer,5402,2026,,,,0.4921,0.4935,444,Historical final training output,False,A,Historical logged results; aggregate corroboration; original predictions unavailable,Accuracy
+Wav2Vec2,400,42,,,0.5124,0.5042,0.5147,11,Official historical Wav2Vec run,True,A,Historical logged results; aggregate corroboration; original predictions unavailable,
+Wav2Vec2,400,123,,,0.529,0.5217,0.5291,12,Official historical Wav2Vec run,True,A,Historical logged results; aggregate corroboration; original predictions unavailable,
+Wav2Vec2,400,2026,,,0.5142,0.5109,0.5142,12,Official historical Wav2Vec run,True,A,Historical logged results; aggregate corroboration; original predictions unavailable,
+Wav2Vec2,800,42,,,0.5982,0.6008,0.6007,12,Official historical Wav2Vec run,True,A,Historical logged results; aggregate corroboration; original predictions unavailable,
+Wav2Vec2,800,123,,,0.6118,0.6132,0.6136,12,Official historical Wav2Vec run,True,A,Historical logged results; aggregate corroboration; original predictions unavailable,
+Wav2Vec2,800,2026,,,0.6243,0.6267,0.6261,12,Official historical Wav2Vec run,True,A,Historical logged results; aggregate corroboration; original predictions unavailable,
+Wav2Vec2,1200,42,,,0.6296,0.6326,0.6326,12,Official historical Wav2Vec run,True,A,Historical logged results; aggregate corroboration; original predictions unavailable,
+Wav2Vec2,1200,123,,,0.6509,0.6532,0.6512,12,Official historical Wav2Vec run,True,A,Historical logged results; aggregate corroboration; original predictions unavailable,
+Wav2Vec2,1200,2026,,,0.6544,0.6547,0.659,12,Official historical Wav2Vec run,True,A,Historical logged results; aggregate corroboration; original predictions unavailable,
+Wav2Vec2,2000,42,,,0.6882,0.686,0.6928,12,Official historical Wav2Vec run,True,A,Historical logged results; aggregate corroboration; original predictions unavailable,
+Wav2Vec2,2000,123,,,0.6657,0.6651,0.667,12,Official historical Wav2Vec run,True,A,Historical logged results; aggregate corroboration; original predictions unavailable,
+Wav2Vec2,2000,2026,,,0.6716,0.6688,0.6761,12,Official historical Wav2Vec run,True,A,Historical logged results; aggregate corroboration; original predictions unavailable,
+Wav2Vec2,3000,42,5.0,0.6763475453178831,0.6710059171597633,0.6720391393397666,0.6698203797129,10,Recovered original continuation CSV and prediction arrays; cells 9-11,True,A,Verified from original predictions,
+Wav2Vec2,3000,123,5.0,0.6872651372334119,0.6875739644970414,0.6880589968225265,0.6913163218054641,10,Recovered original continuation CSV and prediction arrays; cells 9-11,True,A,Verified from original predictions,
+Wav2Vec2,3000,2026,8.0,0.6984865836537478,0.7023668639053254,0.7023286868429196,0.7011308522824207,10,Recovered original continuation CSV and prediction arrays; cells 9-11,True,A,Verified from original predictions,
+Wav2Vec2,4000,42,10.0,0.6820653442009837,0.7207100591715976,0.7176922282040993,0.7236625965733227,10,Recovered original continuation CSV and prediction arrays; cells 9-11,True,A,Verified from original predictions,
+Wav2Vec2,4000,123,9.0,0.70710438208218,0.7189349112426036,0.7175619865094989,0.7185323292144963,10,Recovered original continuation CSV and prediction arrays; cells 9-11,True,A,Verified from original predictions,
+Wav2Vec2,4000,2026,7.0,0.707340480369476,0.7195266272189349,0.718665311338169,0.7226536033730593,10,Recovered original continuation CSV and prediction arrays; cells 9-11,True,A,Verified from original predictions,
+Wav2Vec2,5402,42,10.0,0.7226194616300526,0.7224852071005917,0.7244301762999766,0.725517291803758,10,Recovered original continuation CSV and prediction arrays; cells 9-11,True,A,Verified from original predictions,
+Wav2Vec2,5402,123,4.0,0.6954937094601522,0.7159763313609467,0.7155686470488734,0.7196266237722697,10,Recovered original continuation CSV and prediction arrays; cells 9-11,True,A,Verified from original predictions,
+Wav2Vec2,5402,2026,15.0,0.7070492007742843,0.7289940828402367,0.7268637002172168,0.734547049791621,10,Recovered original continuation CSV and prediction arrays; cells 9-11,True,A,Verified from original predictions,

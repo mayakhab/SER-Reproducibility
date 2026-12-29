@@ -1,0 +1,20 @@
+{
+  "original_continuation_evidence_zip_sha256": "ca4c165f9b81d3c1a15904f334596b945f35eb26f42992b96b5698c509594033",
+  "original_runs_recomputed": 9,
+  "metric_comparisons_passed": 27,
+  "calibration_manuscript_summary_values_matched": 18,
+  "original_full_size_checkpoint_fingerprints": 3,
+  "prediction_probability_csvs": 18,
+  "historical_compact_accuracy_missing": 63,
+  "historical_compact_subset_identity_verified": false,
+  "actual_continuation_csvs_recovered": false,
+  "cross_budget_nesting_verified": false,
+  "cross_model_split_comparability_verified": false,
+  "source_derived_split_assignments_differ": true,
+  "publication_hold_recommended": true,
+  "earlier_2000_overlap_with_reconstructed_continuation_3000": 1060,
+  "retraining_performed": false,
+  "new_model_inference_performed": false,
+  "publication_approved": false,
+  "anonymous_mirror_published": false
+}

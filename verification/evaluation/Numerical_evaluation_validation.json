@@ -1,0 +1,13 @@
+{
+  "30_classification_evaluations": true,
+  "30_calibration_evaluations": true,
+  "15_temperature_fits": true,
+  "All_15_MELD_prediction_arrays_match": true,
+  "All_historical_metrics_match": true,
+  "All_temperatures_match": true,
+  "Validation_NLL_not_increased": true,
+  "Original_test_labels_aligned": true,
+  "Validation_labels_aligned": true,
+  "All_temperatures_positive": true,
+  "Expected_183_metric_comparisons": true
+}

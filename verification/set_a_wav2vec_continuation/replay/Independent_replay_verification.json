@@ -1,0 +1,33 @@
+{
+  "independent_csv_verification_passed": true,
+  "checkpoint_fingerprints_match_original_inventory": true,
+  "historical_probability_hashes_match_original_csvs": true,
+  "all_360_rows_aligned_with_candidate_file_lists_and_original_labels_probabilities": true,
+  "all_18_summary_rows_recomputed": true,
+  "all_3_split_comparisons_recomputed": true,
+  "unique_positions_per_candidate": 60,
+  "unique_discriminating_positions": 48,
+  "all_five_reconstructed_RAVDESS_test_actors_represented": true,
+  "control_predictions_matched_per_candidate_across_seeds": 36,
+  "all_matches_across_seeds": {
+    "Continuation": 180,
+    "Earlier": 151
+  },
+  "different_RAVDESS_matches_across_seeds": {
+    "Continuation": 144,
+    "Earlier": 115
+  },
+  "continuation_closer_across_seeds": 144,
+  "earlier_closer_across_seeds": 0,
+  "same_48_positions_replayed_across_three_seeds": true,
+  "evidence_scope": "Original Set A full-size Wav2Vec checkpoints: 60 selected test positions per seed, not the full test or validation set.",
+  "historical_training_membership_verified": false,
+  "full_historical_test_csv_recovered": false,
+  "independent_verification_reexecuted_inference": false,
+  "source_replay_evidence_zip_sha256": "ed51848ee9298a7b2f102639b602afd8d2e892a6bbfe1b02aa8b5fd6f6ada51c",
+  "previous_repository_zip_sha256": "e93e74060f065de50b460052aaa62bf07a3120de66d416afb76d836eea84e428",
+  "private_replay_input_not_distributed": true,
+  "live_colab_inference_reported": true,
+  "standalone_replay_adaptation_executed_with_weights": false,
+  "standalone_replay_adaptation_cli_help_passed": true
+}

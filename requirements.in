@@ -1,0 +1,12 @@
+numpy
+pandas
+scipy
+scikit-learn
+torch
+transformers
+librosa
+soundfile
+matplotlib
+tqdm
+psutil
+kagglehub

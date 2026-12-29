@@ -1,0 +1,8 @@
+Training_Size,Common_Samples,Overlap_Percent,Same_Membership,Same_Speaker_Set
+400,25,6.25,False,False
+800,101,12.625,False,True
+1200,265,22.083333333333332,False,True
+2000,732,36.6,False,True
+3000,1663,55.43333333333333,False,True
+4000,2984,74.6,False,True
+5402,5402,100.0,True,True

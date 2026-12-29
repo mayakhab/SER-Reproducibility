@@ -1,0 +1,27 @@
+{
+  "base_archive": "SER_ANONYMOUS_SPLIT_REPLAY_VERIFIED.zip",
+  "base_sha256": "ecb4fb536b56273db9dc3f5aaf45a4000b1f7eb236a6241db184084f5de6dede",
+  "previous_files": 284,
+  "previous_files_byte_identical": 279,
+  "previous_files_changed": [
+    "LIMITATIONS.md",
+    "README.md",
+    "results/set_a/README.md",
+    "results/set_a/Set_A_per_seed_results.csv",
+    "verification/Set_A_final_recovery_status.json"
+  ],
+  "canonical_per_seed_scientific_values_unchanged": true,
+  "original_cnn_runs_verified": 21,
+  "individual_cnn_metrics_verified": 63,
+  "aggregate_cnn_values_verified": 42,
+  "missing_individual_accuracy_values": 63,
+  "candidate_lstm_accuracies_accepted": 0,
+  "new_files_including_audit": 61,
+  "final_file_count": 345,
+  "python_and_json_syntax_pass": true,
+  "targeted_privacy_scan_matches": 0,
+  "audio_or_weights_included": false,
+  "retraining_performed": false,
+  "model_inference_performed_in_this_update": false,
+  "repository_published": false
+}

@@ -1,0 +1,40 @@
+{
+  "sample_rate": 16000,
+  "channels": 1,
+  "max_duration_seconds": 4,
+  "max_samples": 64000,
+  "n_mels": 64,
+  "n_fft": 1024,
+  "hop_length": 256,
+  "fmin": 0,
+  "power": 2.0,
+  "logmel_reference": "maximum",
+  "normalization": "per-utterance z-score",
+  "training_epsilon": 1e-08,
+  "meld_epsilon": 1e-06,
+  "training_loader": "librosa.load",
+  "meld_loader": "soundfile.read",
+  "feature_shape": [
+    64,
+    251
+  ],
+  "mean_absolute_tolerance": 1e-05,
+  "maximum_absolute_tolerance": 0.0001,
+  "source_provenance": {
+    "training": [
+      "Set A cell 410",
+      "Set A cell 421",
+      "Set B cell 21"
+    ],
+    "meld": [
+      "Set B cell 75",
+      "Set B cell 80"
+    ]
+  },
+  "original_video_to_wav_verified": false,
+  "original_set_a_cache_identity_verified": false,
+  "historical_wav2vec_feature_extractor_verified": false,
+  "model_retraining_performed": false,
+  "audio_copied_to_repository": false,
+  "module_sha256": "8cd1bba12c491542bf07992e92b88438ef213a751a629af74563a5474322296b"
+}
