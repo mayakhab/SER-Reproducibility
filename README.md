@@ -188,11 +188,11 @@ Missing experimental values have not been imputed.
 Reconstructed subsets are not presented as recovered
 original compact-model subsets.
 
-This package is a candidate for anonymous review.
+All coauthors have approved this package for anonymous peer review.
 A second package-wide text and path inspection found no detected author
 identifiers, email addresses, private Drive paths or secret-shaped strings
 after targeted path cleanup. This was not a guarantee of anonymity.
-Release approval and anonymous mirror verification remain pending.
+The anonymous mirror was verified to open without a reviewer account.
 
 
 ## Historical MELD extraction evidence
@@ -289,8 +289,7 @@ test or validation CSV or the original training manifests. There was no
 retraining. See verification/set_a_wav2vec_continuation/replay/README.md.
 
 Historical results are retained, but cross-session comparisons must be
-qualified and any correction agreed before release. Release remains on
-hold pending coauthor review.
+qualified. Any correction to those comparisons requires coauthor agreement.
 
 ## Recovered original CNN evidence
 
